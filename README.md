@@ -72,19 +72,19 @@ python -m src.plot_results
 - `results/efficiency.png`: gráfica comparativa de eficiencia frente al número de trabajadores.
 
 ## Tabla final de resultados
-*(esto está pendiente para poner los valores de `results/summary.csv` tras la medición oficial)*
+Mediana de 5 repeticiones por configuración sobre 400 señales de 65,536 muestras (`WORK_FACTOR = 22`), medida en un equipo con Intel Core i5-11400H (6 núcleos físicos, 12 lógicos), Windows y Python 3.13.
 
 | Modo | Trabajadores | Mediana (s) | Speedup | Eficiencia |
 | :--- | :---: | :---: | :---: | :---: |
-| Secuencial | 1 | - | 1.00 | 1.00 |
-| Hilos | 1 | - | - | - |
-| Hilos | 2 | - | - | - |
-| Hilos | 4 | - | - | - |
-| Hilos | 8 | - | - | - |
-| Procesos | 1 | - | - | - |
-| Procesos | 2 | - | - | - |
-| Procesos | 4 | - | - | - |
-| Procesos | 8 | - | - | - |
+| Secuencial | 1 | 12.33 | 1.00 | 1.00 |
+| Hilos | 1 | 12.31 | 1.00 | 1.00 |
+| Hilos | 2 | 4.75 | 2.59 | 1.30 |
+| Hilos | 4 | 2.57 | 4.79 | 1.20 |
+| Hilos | 8 | 2.44 | 5.06 | 0.63 |
+| Procesos | 1 | 13.17 | 0.94 | 0.94 |
+| Procesos | 2 | 7.11 | 1.73 | 0.87 |
+| Procesos | 4 | 4.54 | 2.72 | 0.68 |
+| Procesos | 8 | 5.35 | 2.31 | 0.29 |
 
 ## Integrantes
 - Alan Ricardo Alvarado Ahedo
