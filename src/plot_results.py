@@ -12,6 +12,7 @@ DPI = 150
 
 
 def cargar_resumen(ruta):
+    # Lee summary.csv y agrupa los datos por modo hilos o procesos
     datos = {"hilos": [], "procesos": []}
     with ruta.open("r", newline="", encoding="utf-8") as archivo:
         lector = csv.DictReader(archivo)
@@ -31,6 +32,7 @@ def cargar_resumen(ruta):
 
 
 def graficar_speedup(datos, ruta_salida):
+    # Gráfica de aceleración
     x_hilos = [d["trabajadores"] for d in datos["hilos"]]
     y_hilos = [d["speedup"] for d in datos["hilos"]]
     x_procesos = [d["trabajadores"] for d in datos["procesos"]]
@@ -61,6 +63,7 @@ def graficar_speedup(datos, ruta_salida):
 
 
 def graficar_eficiencia(datos, ruta_salida):
+    # Gráfica de eficiencia 
     x_hilos = [d["trabajadores"] for d in datos["hilos"]]
     y_hilos = [d["eficiencia"] for d in datos["hilos"]]
     x_procesos = [d["trabajadores"] for d in datos["procesos"]]
@@ -93,6 +96,7 @@ def graficar_eficiencia(datos, ruta_salida):
 
 
 def main():
+    # Genera las dos gráficas a partir de results/summary.csv
     if not SUMMARY_PATH.exists():
         raise FileNotFoundError(
             f"No se encontró {SUMMARY_PATH}. Ejecuta primero 'python -m src.benchmark'."
