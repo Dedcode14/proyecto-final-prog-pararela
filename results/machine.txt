@@ -1,0 +1,4 @@
+Núcleos lógicos: 12
+Procesador: Intel64 Family 6 Model 141 Stepping 1, GenuineIntel
+Sistema operativo: Windows 11 (Windows-11-10.0.26200-SP0)
+Versión de Python: 3.13.5
